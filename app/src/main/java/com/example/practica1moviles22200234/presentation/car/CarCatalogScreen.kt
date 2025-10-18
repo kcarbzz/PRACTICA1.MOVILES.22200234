@@ -25,7 +25,7 @@ data class Car(
     val price: Double,
     val imageUrl: String
 )
-
+//hola
 val carList = listOf(
     Car("Ferrari", "SF90 Stradale", 507000.0, "https://images.unsplash.com/photo-1592198084033-aade902d1aae?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHN1cGVyZGVwb3J0aXZvc3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000"),
     Car("Lamborghini", "Aventador SVJ", 517770.0, "https://images.unsplash.com/photo-1607870379000-1f6d5e892aba?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1152"),
