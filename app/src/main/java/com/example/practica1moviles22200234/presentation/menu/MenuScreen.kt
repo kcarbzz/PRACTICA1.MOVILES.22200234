@@ -1,0 +1,31 @@
+package com.example.practica1moviles22200234.presentation.menu
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.Button
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.navigation.NavController
+import com.example.practica1moviles22200234.navigation.AppScreens
+
+@Composable
+fun MenuScreen(navController: NavController) {
+    Column(
+        modifier = Modifier.fillMaxSize(),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Button(onClick = { navController.navigate(AppScreens.WaterConsumptionScreen.route) }) {
+            Text("Calculadora de consumo de agua")
+        }
+        Button(onClick = { navController.navigate(AppScreens.PhysicalActivityScreen.route) }) {
+            Text("Registro de actividad física")
+        }
+        Button(onClick = { navController.navigate(AppScreens.CarCatalogScreen.route) }) {
+            Text("Catálogo de Autos deportivos")
+        }
+    }
+}
